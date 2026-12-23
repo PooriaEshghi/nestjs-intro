@@ -91,6 +91,7 @@
     "liquidjs": "10.30.0",
     "lodash": "4.18.1",
     "multer": "2.4.0",
+    "parse5": "8.1.1",
     "path-to-regexp@^0.1": "0.1.13",
     "picomatch@^2": "2.3.2",
     "picomatch@^4": "4.0.7",
